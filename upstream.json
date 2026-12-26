@@ -1,0 +1,8 @@
+{
+  "module": "move-transition",
+  "version": "3.2.2",
+  "tier": "pure-c",
+  "upstream_repo": "https://github.com/exeldro/obs-move-transition.git",
+  "upstream_commit": "dcb4333",
+  "build_notes": "Clone upstream into ./src (or pass -DUPSTREAM_DIR=<path>) and build with Android NDK r30 + OBSAndroidPlugin SDK (Pure-C, no Qt required)."
+}
