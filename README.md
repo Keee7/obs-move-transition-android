@@ -1,28 +1,30 @@
 # move-transition for OBS for Android
 
-[exeldro/obs-move-transition](https://github.com/exeldro/obs-move-transition) 的 Android arm64-v8a 移植版，适配 [OBS for Android](https://github.com/Keee7/OBS-for-Android)。
+**English** · [简体中文](README_CN.md) · [Plugin Directory](https://keee7.github.io/OBS-for-Android-Plugins/?lang=en)
 
-- 版本：`3.2.2`
-- 上游提交：`dcb4333`
-- 插件级别：Pure-C / Tier 1，ABI v1、NDK r30
-- 差异说明：移除 Windows 专属 DirectShow 滤镜，其余转场与 Move 滤镜与桌面版一致
-- 许可证：GPL-2.0-or-later
+Android arm64-v8a port of [exeldro/obs-move-transition](https://github.com/exeldro/obs-move-transition) for [OBS for Android](https://github.com/Keee7/OBS-for-Android).
 
-## 安装
+- Version: `3.2.2`
+- Upstream commit: `dcb4333`
+- Tier: Pure-C / Tier 1, ABI v1, NDK r30
+- Differences: Windows-only DirectShow filter excluded; all transitions and Move filters match desktop
+- License: GPL-2.0-or-later
 
-从 [Releases](https://github.com/Keee7/obs-move-transition-android/releases) 下载 `.obsplugin` 安装包：
+## Installation
 
-1. 直接点击 `.obsplugin` 文件，选择 OBS for Android 打开导入。
-2. 在 OBS for Android「工具 → 插件管理器 → 导入插件」中选择该文件。
+Download the `.obsplugin` archive from [Releases](https://github.com/Keee7/obs-move-transition-android/releases):
 
-导入后重启 OBS for Android 生效。
+1. Open the `.obsplugin` file directly with OBS for Android.
+2. Or import it inside OBS for Android via **Tools → Plugin Manager → Import Plugin**.
 
-## 从源码构建
+Restart OBS for Android to apply.
 
-1. 拉取上游源码到 `src/` 并检出 `dcb4333`：
+## Building from Source
+
+1. Clone upstream into `src/` at commit `dcb4333`:
    ```bash
    git clone https://github.com/exeldro/obs-move-transition.git src
    git -C src checkout dcb4333
    ```
-2. 使用 Android NDK r30 与 OBS for Android Plugin SDK 编译 `CMakeLists.txt`。
-3. 使用主仓 `scripts/pack-obsplugin.py` 打包 `move-transition.so` 与 `src/data/`。
+2. Build `CMakeLists.txt` with Android NDK r30 and OBS for Android Plugin SDK.
+3. Package `move-transition.so` and `src/data/` using `scripts/pack-obsplugin.py` from OBS for Android.
